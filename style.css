@@ -1,0 +1,168 @@
+/* Stile generale con colori rilassanti */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #dde0bd;
+    color: #343333; 
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Stile per l'intestazione */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Stile per il titolo principale */
+h1 {
+    color: #111d13;
+    font-weight: 500;
+}
+
+/* Stile per il contenitore principale */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    background-color: #c9cba3;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(147, 146, 146, 0.05);
+    border: 1px solid #e7dfdf;
+}
+
+/* Stile per i titoli delle sezioni */
+h2 {
+    color: #0d2818;
+    border-bottom: 1px solid #e9e9e9;
+    padding-bottom: 10px;
+    font-weight:370;
+}
+
+/* === Sezione Animazione Frasi Motivazionali === */
+.motivation-banner {
+    background-color: #2d4e3b;
+    color: wheat;
+    padding: 10px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    margin-bottom: 30px;
+}
+
+.motivation-banner p {
+    display: inline-block;
+    padding-left: 100%;
+    margin: 0;
+    font-size: 17px;
+    animation: scroll-text 47s linear infinite;
+}
+
+@keyframes scroll-text {
+    from {
+        transform: translateX(0%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* === Sezione To-Do List === */
+.input-area {
+    display: flex; /* Mette input e pulsante sulla stessa riga */
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1; /* Fa sì che l'input occupi tutto lo spazio disponibile */
+    padding: 10px;
+    border: 1px solid #c7c9c4;
+    border-radius: 8px 0 0 8px; /* Arrotonda solo gli angoli a sinistra */
+    font-size: 16px;
+}
+
+#add-task-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #8f9d77; /* Il nostro verde salvia */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0; /* Arrotonda solo gli angoli a destra */
+}
+
+#task-list {
+    list-style: none; /* Rimuove i pallini della lista */
+    padding: 0;
+}
+
+#task-list li {
+    background-color: #789d27;
+    padding: 15px;
+    border-bottom: 1px solid #c6debe;
+    cursor: pointer; /* Fa apparire la manina per indicare che è cliccabile */
+    transition: background-color 0.2s; /* Piccola animazione */
+}
+
+#task-list li:hover {
+    background-color: #f0f0f0;
+}
+
+/* Stile per le righe della To-Do list (modificato) */
+#task-list li {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    
+    /* Aggiunte per allineare testo e icona */
+    display: flex;
+    justify-content: space-between; /* Spinge testo e icona ai lati opposti */
+    align-items: center; /* Allinea verticalmente al centro */
+}
+
+/* Stile per la nuova icona di cancellazione */
+.delete-icon {
+    cursor: pointer; /* Mostra la manina al passaggio del mouse */
+    font-size: 18px; /* Rendiamo l'icona un po' più grande */
+    transition: transform 0.2s; /* Piccola animazione di ingrandimento */
+}
+
+.delete-icon:hover {
+    transform: scale(1.2); /* Ingrandisce l'icona quando ci passi sopra */
+}
+
+/* =================================== */
+/* === MEDIA QUERY PER I TELEFONI === */
+/* =================================== */
+
+/* Queste regole si attivano solo se lo schermo è largo 768px o meno */
+@media (max-width: 768px) {
+
+    /* Riduciamo gli spazi ai lati del corpo della pagina */
+    body {
+        padding: 10px;
+    }
+
+    /* Il contenitore principale ora occupa quasi tutta la larghezza */
+    main {
+        padding: 15px;
+    }
+
+    /* Riduciamo le dimensioni dei titoli per non farli essere troppo invadenti */
+    h1 {
+        font-size: 28px; /* Era più grande */
+    }
+
+    h2 {
+        font-size: 20px; /* Era più grande */
+    }
+    
+    /* Rendiamo il testo dell'input e del pulsante leggermente più piccolo */
+    #task-input, #add-task-button {
+        font-size: 14px;
+    }
+
+    /* Rallentiamo un po' l'animazione, che su schermi piccoli può sembrare più veloce */
+    .motivation-banner p {
+        animation: scroll-text 55s linear infinite; /* Aumentiamo la durata */
+    }
+}
