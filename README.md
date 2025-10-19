@@ -1,4 +1,4 @@
-# Progetto "Feel Bene" - La Mia Prima Web App Personale
+# Progetto "Feel Bene" 
 
 "Feel Bene" è una semplice ma potente web application creata per il benessere personale e la produttività quotidiana. Nata come un'idea per un piano di crescita personale, questa app è diventata un progetto pratico per applicare e consolidare le mie competenze di sviluppo front-end.
 
